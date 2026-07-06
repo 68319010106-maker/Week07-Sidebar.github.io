@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week07-Sidebar </title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Content หลัก -->
+        <main class="main-content">
+            <h1>หน้าเนื้อหาหลัก</h1>
+            <p>ยินดีต้อนรับสู่ระบบจัดการข้อมูล โทนสีเข้มแบบ Modern Dark Mode</p>
+            <div class="dummy-image">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tech">
+            </div>
+        </main>
+
+        <!-- Sidebar โทนเข้ม -->
+        <aside class="sidebar">
+            
+            <!-- 1. ข่าวล่าสุด (Clickable) -->
+            <section class="widget">
+                <h3 class="widget-title">ข่าวล่าสุด</h3>
+                <ul class="news-list">
+                    <li><a href="https://google.com" target="_blank"><i class="fa-solid fa-chevron-right"></i> อัปเดต Patch ความปลอดภัยใหม่</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> สรุปงานสัมมนาไอที 2024</a></li>
+                </ul>
+            </section>
+
+            <!-- 2. หมวดหมู่ -->
+            <section class="widget">
+                <h3 class="widget-title">หมวดหมู่</h3>
+                <ul class="category-list">
+                    <li><a href="#">Gadgets <span class="count">24</span></a></li>
+                    <li><a href="#">Software <span class="count">18</span></a></li>
+                    <li><a href="#">Hardware <span class="count">09</span></a></li>
+                </ul>
+            </section>
+
+            <!-- 3. ป้ายกำกับ (Tags) -->
+            <section class="widget">
+                <h3 class="widget-title">Tags</h3>
+                <div class="tag-cloud">
+                    <a href="#" class="tag">Coding</a>
+                    <a href="#" class="tag">AI</a>
+                    <a href="#" class="tag">WebDesign</a>
+                    <a href="#" class="tag">Gaming</a>
+                </div>
+            </section>
+
+            <!-- 4. สินค้ายอดนิยม (มีรูปภาพและคลิกได้) -->
+            <section class="widget">
+                <h3 class="widget-title">สินค้ายอดนิยม</h3>
+                <div class="product-item" onclick="location.href='#product1'">
+                    <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=80" alt="Monitor">
+                    <div class="product-detail">
+                        <span class="name">UltraWide Monitor</span>
+                        <span class="price">12,900.-</span>
+                    </div>
+                </div>
+                <div class="product-item" onclick="location.href='#product2'">
+                    <img src="https://images.unsplash.com/photo-1542491595-3015c178ce0a?ixlib=rb-1.2.1&auto=format&fit=crop&w=150&q=80" alt="Watch">
+                    <div class="product-detail">
+                        <span class="name">Smart Watch v2</span>
+                        <span class="price">4,500.-</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. เมนูลัด (ปุ่มกดแบบเข้ม) -->
+            <section class="widget">
+                <h3 class="widget-title">เมนูลัด</h3>
+                <div class="quick-menu">
+                    <a href="javascript:void(0)" onclick="handleMenu('Dashboard')" class="menu-btn"><i class="fa-solid fa-gauge"></i> แดชบอร์ด</a>
+                    <a href="javascript:void(0)" onclick="handleMenu('Settings')" class="menu-btn"><i class="fa-solid fa-gear"></i> ตั้งค่าระบบ</a>
+                </div>
+            </section>
+
+            <!-- 6. ปฏิทิน -->
+            <section class="widget">
+                <h3 class="widget-title">ปฏิทินกิจกรรม</h3>
+                <div id="calendar" class="dark-calendar"></div>
+            </section>
+
+            <!-- 7. ป้ายประชาสัมพันธ์ -->
+            <section class="widget promo-box">
+                <a href="https://www.apple.com" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1616410011236-7a42121da981?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" alt="Ad" class="promo-img">
+                    <div class="promo-overlay">โปรโมชั่นพิเศษ!</div>
+                </a>
+            </section>
+
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

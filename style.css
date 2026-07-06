@@ -1,0 +1,158 @@
+/* Dark Theme Setup */
+:root {
+    --bg-main: #121212;
+    --bg-card: #1e1e1e;
+    --bg-hover: #2d2d2d;
+    --text-primary: #e0e0e0;
+    --text-secondary: #b0b0b0;
+    --accent-color: #00adb5; /* สีฟ้า Cyan */
+    --border-color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Kanit', sans-serif; /* แนะนำให้ต่อเน็ตเพื่อให้ดึงฟอนต์ได้ หรือใช้ sans-serif */
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+}
+
+.container {
+    display: flex;
+    max-width: 1300px;
+    margin: 20px auto;
+    gap: 25px;
+    padding: 0 20px;
+}
+
+/* Main Content */
+.main-content {
+    flex: 3;
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 12px;
+}
+.dummy-image img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    opacity: 0.8;
+}
+
+/* Sidebar Widgets */
+.sidebar {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.widget {
+    background: var(--bg-card);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.widget-title {
+    font-size: 1.1rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+    border-left: 4px solid var(--accent-color);
+    padding-left: 10px;
+}
+
+/* ลิงค์และรายการ */
+ul { list-style: none; }
+.news-list li, .category-list li {
+    margin-bottom: 12px;
+    border-bottom: 1px solid #2a2a2a;
+    padding-bottom: 8px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+.count {
+    float: right;
+    background: #333;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+
+/* Tags */
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+    background: #333;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+}
+.tag:hover { background: var(--accent-color); color: white; }
+
+/* Product Item */
+.product-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.product-item:hover { background: var(--bg-hover); }
+.product-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.product-detail .name { display: block; font-size: 0.9rem; }
+.product-detail .price { color: var(--accent-color); font-weight: bold; }
+
+/* Quick Menu Buttons */
+.quick-menu { display: flex; flex-direction: column; gap: 10px; }
+.menu-btn {
+    background: #2a2a2a;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.menu-btn:hover { background: var(--accent-color); color: #121212; }
+
+/* Calendar */
+.calendar-table { width: 100%; color: var(--text-secondary); font-size: 0.85rem; }
+.calendar-table th { color: var(--accent-color); padding: 5px; }
+.calendar-table td { padding: 8px; text-align: center; border: 1px solid #2a2a2a; }
+.today { background: var(--accent-color); color: #121212; border-radius: 4px; font-weight: bold; }
+
+/* Promo Image */
+.promo-box { position: relative; padding: 0; overflow: hidden; height: 180px; }
+.promo-img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+.promo-box:hover .promo-img { transform: scale(1.1); }
+.promo-overlay {
+    position: absolute; bottom: 0; background: rgba(0, 173, 181, 0.8);
+    width: 100%; padding: 10px; text-align: center; color: #121212; font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container { flex-direction: column; }
+    .sidebar { order: 2; }
+}
